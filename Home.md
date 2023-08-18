@@ -1,7 +1,7 @@
 This wiki is intended to document the possible configuration options for the STAC catalog generator.
 Currently the options are changing rapidly, once a stable state is reached a version should be assigned to be able to describe changes between versions.
 
-## Catalogs:
+# Catalog
 
 A catalog instance can be configured by creating a yaml file in the `catalogs` folder.
 The file can be configured with following parameters:
@@ -14,7 +14,7 @@ The file can be configured with following parameters:
 | **assets_endpoint**|string| Url base path to where locations will be deployed|
 | **collections**|[string]| List of collections that will be part of the catalog, have to match file names of collections configured in the `collections` folder (without the extension)|
 
-## Collections:
+# Collection
 
 A collections can be defined by creating a yaml file in the `collections` folder.
 The collection can be configured with following parameters:
@@ -33,7 +33,7 @@ The collection can be configured with following parameters:
 | **Agency** | [string] | List of agency strings that represent the collection |
 | **Image** | string | Relative path (which root is taken from the `assets_endpoint` configured for the catalog) to a preview image file|
 | **Legend** | string | Relative path (which root is taken from the `assets_endpoint` configured for the catalog) to colormap legend image file |
-| **Resources** | [resource] | List of `resources` provided by the collection (typically will only be one resource) |
+| **Resources** | [[resource](Resource)] | List of `resources` provided by the collection (typically will only be one resource) |
 | **Services** | [service] | List of `services` provided by the collection (typically will only be one service) |
 
 
