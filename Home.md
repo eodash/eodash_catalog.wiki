@@ -34,23 +34,4 @@ The collection can be configured with following parameters:
 | **Image** | string | Relative path (which root is taken from the `assets_endpoint` configured for the catalog) to a preview image file|
 | **Legend** | string | Relative path (which root is taken from the `assets_endpoint` configured for the catalog) to colormap legend image file |
 | **Resources** | [[resource](Resource)] | List of `resources` provided by the collection (typically will only be one resource) |
-| **Services** | [service] | List of `services` provided by the collection (typically will only be one service) |
-
-
-### Service
-Currently two services are supported, Sentinel Hub's and VEDA's Statistical API. When adding the service section the corresponding Endpoint is expected to be configured. So if VEDA's statistical service is added it can only be done if the VEDA endpoint has also been added to the configuration.
-
-#### Statistical API (SH)
-|Element|Type|Description|
-|---|---|---|
-|EndPoint|string| Url to endpoint, usually `https://services.sentinel-hub.com/api/v1/statistics`|
-|Name|string| `Statistical API`|
-|CollectionId|string| Identifier of the data collection of SH
-|Script|string|Relative path (which root is taken from the `assets_endpoint` configured for the catalog) to a javascript evalscript|
-
-#### VEDA Statistics
-|Element|Type|Description|
-|---|---|---|
-|EndPoint|string| Url to endpoint, usually `https://services.sentinel-hub.com/api/v1/statistics`|
-|Name|string| `VEDA Statistics`|
-
+| **Services** | [[service](Service)] | List of `services` provided by the collection (typically will only be one service) |
