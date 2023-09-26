@@ -46,7 +46,7 @@ Element | Type | Description
 -- | -- | --
 sci:doi | string | The DOI of the data, e.g. 10.1000/xyz123. This MUST NOT be a DOIs link
 sci:citation | string | The recommended human-readable reference (citation) to be used by publications citing the data
-sci:publications | [[Publication](##Publication)] | List of relevant publications referencing and describing the data
+sci:publications | [[Publication](#Publication)] | List of relevant publications referencing and describing the data
 
 ## Publication
 
