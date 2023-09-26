@@ -31,6 +31,7 @@ The collection can be configured with following parameters:
 | **Satellite** | [string] | List of satellite strings that represent the collection |
 | **Sensor** | [string] | List of sensor strings that represent the collection |
 | **Agency** | [string] | List of agency strings that represent the collection |
+| **Provider** | [[provider](Provider)] | List of `providers` of the collection
 | **Image** | string | Relative path (which root is taken from the `assets_endpoint` configured for the catalog) to a preview image file|
 | **Legend** | string | Relative path (which root is taken from the `assets_endpoint` configured for the catalog) to colormap legend image file |
 | **Resources** | [[resource](Resource)] | List of `resources` provided by the collection (typically will only be one resource) |
