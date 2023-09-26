@@ -1,4 +1,4 @@
-Information of a provider of the current dataset being described. Based on (STAC provider)[https://github.com/radiantearth/stac-api-spec/blob/main/stac-spec/collection-spec/collection-spec.md#provider-object] information.
+Information of a provider of the current dataset being described. Based on [STAC provider](https://github.com/radiantearth/stac-api-spec/blob/main/stac-spec/collection-spec/collection-spec.md#provider-object) information.
 
 Following parameters are configurable:
 
