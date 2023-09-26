@@ -31,8 +31,40 @@ The collection can be configured with following parameters:
 | **Satellite** | [string] | List of satellite strings that represent the collection |
 | **Sensor** | [string] | List of sensor strings that represent the collection |
 | **Agency** | [string] | List of agency strings that represent the collection |
-| **Provider** | [[provider](Provider)] | List of `providers` of the collection
+| **Provider** | [[Provider](Provider)] | List of `providers` of the collection
+| **Citation** | [Citation](#Citation) | Citation object containing information on citation aspects of data
 | **Image** | string | Relative path (which root is taken from the `assets_endpoint` configured for the catalog) to a preview image file|
 | **Legend** | string | Relative path (which root is taken from the `assets_endpoint` configured for the catalog) to colormap legend image file |
-| **Resources** | [[resource](Resource)] | List of `resources` provided by the collection (typically will only be one resource) |
-| **Services** | [[service](Service)] | List of `services` provided by the collection (typically will only be one service) |
+| **Resources** | [[Resource](Resource)] | List of `resources` provided by the collection (typically will only be one resource) |
+| **Services** | [[Service](Service)] | List of `services` provided by the collection (typically will only be one service) |
+
+# Citation
+
+Based on the [STAC scientific extension](https://github.com/stac-extensions/scientific).
+
+Element | Type | Description
+-- | -- | --
+sci:doi | string | The DOI of the data, e.g. 10.1000/xyz123. This MUST NOT be a DOIs link
+sci:citation | string | The recommended human-readable reference (citation) to be used by publications citing the data
+sci:publications | [[Publication](##Publication)] | List of relevant publications referencing and describing the data
+
+## Publication
+
+Element | Type | Description
+-- | -- | --
+doi | string | The DOI of a publication referencing the data. This MUST NOT be a DOIs link.
+citation | string | Citation of a publication referencing the data.
+
+Example citation:
+```
+Citation:
+    citation: This string needs to be added when using the data
+    doi: 10.5061/dryad.s2v81.2
+    publication:
+        - citation: Citation string of publication
+          doi: 10.5061/dryad.s2v81.3
+        - citation: Another string of publication
+          doi: 10.5061/dryad.s2v81.4
+```
+
+
