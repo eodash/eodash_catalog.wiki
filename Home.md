@@ -44,27 +44,27 @@ Based on the [STAC scientific extension](https://github.com/stac-extensions/scie
 
 Element | Type | Description
 -- | -- | --
-sci:doi | string | The DOI of the data, e.g. 10.1000/xyz123. This MUST NOT be a DOIs link
-sci:citation | string | The recommended human-readable reference (citation) to be used by publications citing the data
-sci:publications | [[Publication](#Publication)] | List of relevant publications referencing and describing the data
+DOI | string | The DOI of the data, e.g. 10.1000/xyz123. This MUST NOT be a DOIs link
+Citation | string | The recommended human-readable reference (citation) to be used by publications citing the data
+Publications | [[Publication](#Publication)] | List of relevant publications referencing and describing the data
 
 ## Publication
 
 Element | Type | Description
 -- | -- | --
-doi | string | The DOI of a publication referencing the data. This MUST NOT be a DOIs link.
-citation | string | Citation of a publication referencing the data.
+DOI | string | The DOI of a publication referencing the data. This MUST NOT be a DOIs link.
+Citation | string | Citation of a publication referencing the data.
 
 Example citation:
 ```
 Citation:
-    citation: This string needs to be added when using the data
-    doi: 10.5061/dryad.s2v81.2
-    publication:
-        - citation: Citation string of publication
-          doi: 10.5061/dryad.s2v81.3
-        - citation: Another string of publication
-          doi: 10.5061/dryad.s2v81.4
+    Citation: This string needs to be added when using the data
+    DOI: 10.5061/dryad.s2v81.2
+    Publication:
+        - Citation: Citation string of publication
+          DOI: 10.5061/dryad.s2v81.3
+        - Citation: Another string of publication
+          DOI: 10.5061/dryad.s2v81.4
 ```
 
 
