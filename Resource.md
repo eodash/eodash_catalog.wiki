@@ -1,10 +1,11 @@
 
-Currently 5 different resource types are supported:
+Currently 6 different resource types are supported:
 * SentinelHub - Allows integration of dataset 
 * GeoDB
 * GeoDB Vector Tile
 * WMS
 * VEDA
+* XCube Server
 
 Different resources require different parameters but multiple are shared, still in order to help find the required ones they are described per resource type:
 
@@ -61,3 +62,16 @@ Different resources require different parameters but multiple are shared, still 
 |TimeKey|string|Identifier of table parameter that contains time information|
 |MatchKey|string|Identifier of table parameter that will be used to match with vector tile features|
 |Parameters|[string]|List of parameter identifiers which will be retrieved from the database|
+
+# XCube Server
+
+|Element|Type|Description|Example|
+|---|---|---|---|
+|EndPoint|string| Url to XCube Server API endpoint | https://sampleurl.com/api|
+|Name|string| Fixed to `xcube` |`xcube`|
+|Type|string| Fixed to `zarr` | `zarr` |
+|StacEndpoint|string| Endpoint where the STAC catalog served is served. | /stac |
+|DatacubeId|string| Name of the datacube to extract. | esdc |
+|Variable|string| Variable to extract from the datacube | KNDVI | 
+|ColormapName|string| Default colormap to use for tiles visualisation. See /colormaps.html endpoint of XCube server for available | rain | 
+|Rescale|[float,float]| Minimum and maximum values for rescaling the data | [0,5] | 
