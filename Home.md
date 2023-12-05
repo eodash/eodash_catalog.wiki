@@ -31,6 +31,7 @@ The collection can be configured with following parameters:
 | **Satellite** | [string] | List of satellite strings that represent the collection |
 | **Sensor** | [string] | List of sensor strings that represent the collection |
 | **Agency** | [string] | List of agency strings that represent the collection |
+| **License** | [string] | License for working with the data exposed in the collection |
 | **Provider** | [[Provider](Provider)] | List of `providers` of the collection
 | **Citation** | [Citation](#Citation) | Citation object containing information on citation aspects of data
 | **Image** | string | Relative path (which root is taken from the `assets_endpoint` configured for the catalog) to a preview image file|
