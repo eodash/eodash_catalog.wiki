@@ -13,3 +13,7 @@ Currently two services are supported, Sentinel Hub's and VEDA's Statistical API.
 |---|---|---|
 |EndPoint|string| Url to endpoint, usually `https://services.sentinel-hub.com/api/v1/statistics`|
 |Name|string| `VEDA Statistics`|
+
+# XCube Server
+
+Does not have a special configuration. Eodash automatically infers /analytics endpoint parameters from the supplied values in Resources config key.
