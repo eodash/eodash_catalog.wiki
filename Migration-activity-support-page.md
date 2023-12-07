@@ -39,13 +39,18 @@ https://github.com/eurodatacube/eodash-assets/tree/descriptions-before-split
 
 ## Testing of catalog
 The race and trilateral test instances showing the catalog are here:
+
 (Please be aware that as testing instances availability is not guaranteed and changes are to be expected)
-https://eodash-testing.eox.at/ui-panels-cat/
-https://eodash-trilateral-testing.eox.at/ui-panels-cat/
+
+- https://eodash-testing.eox.at/ui-panels-cat/
+- https://eodash-trilateral-testing.eox.at/ui-panels-cat/
 (if you don't have access credentials please let someone at EOX know)
 
 When creating a pull request to master in the eodash-catalog repository the catalog will be build as preview.
 It is then possible to test the client with preview catalogs using the catalog key in the url:
+
+(Please be aware that as testing instances availability is not guaranteed and changes are to be expected)
+
 - https://eodash-testing.eox.at/ui-panels-cat/?catalog=<branch_name>
 - https://eodash-trilateral-testing.eox.at/ui-panels-cat/?catalog=<branch_name>
 
