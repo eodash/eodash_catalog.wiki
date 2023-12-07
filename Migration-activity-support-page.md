@@ -63,6 +63,11 @@ It is also possible to see the instance catalog using a generic STAC client, suc
 The current configuration files have room for evolution, the idea is to make as much use of potential STAC related evolutions, such as new or updated STAC extensions to provide as much valuable information for description of the data as possible.
 An issue investigating possible extension and information of interest is [here](https://github.com/eurodatacube/eodash-catalog/issues/7). This issue links to another [spreadsheet](https://docs.google.com/spreadsheets/d/1Rzygo7mt-d5Sb1OtvjTh270sKg-SgFkH-uI8GI2l2-M/edit?usp=sharing) reviewing possible parameter and extension mapping.
 
+Some aspects / features that have been discussed follow. It might be good to have a separate issue for this or maybe include it in the issue mentioned above.
+- when generating catalog review how/if provide last modified information
+- evaluate how eodash stories the collection is featured in can be linked (currently probably as asset)
+- extend Service definition to allow linking to notebook examples
+
 ## Parameter mapping to eodash 
 Here is now a quick rundown of how the parameters map to the client without the new data panel concept, it is important to consider that this is currently evolving and will provide more information from the configuration/catalog files.
 
