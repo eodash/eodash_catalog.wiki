@@ -30,7 +30,6 @@ Different resources require different parameters but multiple are shared, still 
 |CollectionId|string| Identifier of the table/collection containing the data|
 |AdditionalQueryString|string| Optional query parameters to be appended to the postgrest query |
 
-where_parameter
 # WMS
 
 |Element|Type|Description|
