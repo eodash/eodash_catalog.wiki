@@ -29,6 +29,8 @@ Different resources require different parameters but multiple are shared, still 
 |Database|string| Identifier of the database containing the collection in geoDB|
 |CollectionId|string| Identifier of the table/collection containing the data|
 |AdditionalQueryString|string| Optional query parameters to be appended to the postgrest query |
+|IdKey|string| Optional name of column to use for value of ID of the STAC Item. Default value: `city` |
+
 
 # WMS
 
