@@ -32,6 +32,7 @@ The collection can be configured with following parameters:
 | **Sensor** | [string] | List of sensor strings that represent the collection |
 | **Agency** | [string] | List of agency strings that represent the collection |
 | **License** | [string] | Collection's license(s), either a [SPDX License identifier](https://spdx.org/licenses/), various if multiple licenses apply or proprietary for all other cases. |
+| **Locations** | [[Locations](Locations)] | List of `locations` of the collection
 | **Provider** | [[Provider](Provider)] | List of `providers` of the collection
 | **Citation** | [Citation](#Citation) | Citation object containing information on citation aspects of data
 | **Image** | string | Relative path (which root is taken from the `assets_endpoint` configured for the catalog) to a preview image file|
