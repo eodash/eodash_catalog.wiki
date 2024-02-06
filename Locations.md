@@ -2,7 +2,8 @@ Locations allow defining points of interest within some of the provider types. A
 In order to allow highlighting these regions the wanted locations can be specified and described.
 
 Locations can be used for [Sentinel Hub](Resource#sentinel-hub-sh) and [Sentinel Hub WMS](Resource#sentinel-hub-wms) Resources.
-*Locations are required for `Sentinel Hub WMS` resources!*
+
+**Locations are required for `Sentinel Hub WMS` resources!**
 
 Element | Type | Description
 -- | -- | --
