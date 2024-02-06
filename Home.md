@@ -37,7 +37,8 @@ The collection can be configured with following parameters:
 | **Citation** | [Citation](#Citation) | Citation object containing information on citation aspects of data
 | **Image** | string | Relative path (which root is taken from the `assets_endpoint` configured for the catalog) to a preview image file|
 | **Legend** | string | Relative path (which root is taken from the `assets_endpoint` configured for the catalog) to colormap legend image file |
-| **Resources** | [[Resource](Resource)] | List of `resources` provided by the collection (typically will only be one resource) |
+| **Subcollections** | [[Subcollections](Subcollections)] | List of `Subcollections` that are integrated into the defined collection. When used no `Resources` should be defined, thes Resources of the linked subcollections are used. |
+| **Resources** | [[Resource](Resource)] | REQUIRED (if no `Subcollections are specified) List of `resources` provided by the collection (typically will only be one resource) |
 | **Services** | [[Service](Service)] | List of `services` provided by the collection (typically will only be one service) |
 
 # Citation
