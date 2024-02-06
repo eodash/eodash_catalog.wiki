@@ -19,6 +19,17 @@ Different resources require different parameters but multiple are shared, still 
 |CollectionId|string| Identifier of the underlying dataset in SH (looks like a hash)|
 |LayerId|string| Identifier for configured visualization (WMS) layer in SH |
 
+# Sentinel Hub WMS
+This endpoint is intended to allow manually defining locations and times for public sentinelhub collections. This is a very specific use case that will probably not be needed by an external integrator.
+*Requires Locations definition which provide areas and times!*
+
+|Element|Type|Description|
+|---|---|---|
+|EndPoint|string| Url to resource endpoint, usually `https://services.sentinel-hub.com`|
+|Name|string| `Sentinel Hub WMS`|
+|CollectionId|string| Identifier of the underlying [public dataset in SH](https://collections.sentinel-hub.com/) |
+|LayerId|string| Identifier for configured visualization (WMS) layer in SH |
+
 
 # GeoDB 
 
