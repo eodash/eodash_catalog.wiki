@@ -5,6 +5,7 @@ Currently two services are supported, Sentinel Hub's and VEDA's Statistical API.
 |---|---|---|
 |EndPoint|string| Url to endpoint, usually `https://services.sentinel-hub.com/api/v1/statistics`|
 |Name|string| `Statistical API`|
+|Type|string| Can be either `byoc` or `zarr`, defaults to byoc|
 |CollectionId|string| Identifier of the data collection of SH
 |Script|string|Relative path (which root is taken from the `assets_endpoint` configured for the catalog) to a javascript evalscript|
 
