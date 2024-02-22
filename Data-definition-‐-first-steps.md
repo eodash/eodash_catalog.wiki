@@ -36,7 +36,7 @@ To help making the expected content more understandable here are some good pract
 
 ### Markdown description
 
-Here is an example description for an ALOS-2 based dataset. You can make use of the full potential of markdown to add links, text styling, bullet lists, etc.
+Here is an example description for an ALOS-2 based dataset. You can make use of the full potential of markdown to add links, text styling, bullet lists, etc. If you want more information on markdown possibilities please visit [this link](https://www.markdownguide.org/)should be helpful.
 
 ```
 This [ALOS-2 ScanSAR](https://alos-pasco.com/en/alos-2/spec/) L2.1 product contains geometrically corrected (orthorectified) data in selected AOIs between 2019 and 2020 for NASA/ESA/JAXA EODashboard Hackathon. 
