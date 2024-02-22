@@ -4,7 +4,7 @@ Following parameters are configurable:
 
 Element | Type | Description
 -- | -- | --
-**Spaceborne** | [Spaceborne](#Spaceborne) | Information if the source is spaceborn, see [SpaceBorne](#SpaceBorne).
+**Spaceborne** | [Spaceborne](#Spaceborne) | Information if the source is spaceborn, see [Spaceborne](#Spaceborne).
 **InSitu** | [string] | List of in situ data sources.
 **Other** | [string] | List of other data sources that are not covered by spaceborn or in situ.
 
