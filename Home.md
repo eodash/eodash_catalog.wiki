@@ -1,5 +1,9 @@
 This wiki is intended to document the possible configuration options for the STAC catalog generator.
-Currently the options are changing rapidly, once a stable state is reached a version should be assigned to be able to describe changes between versions.
+The configuration options are in the process of being formalized, changes can be expected.
+
+If you are here to learn how to provide information for data integrations we invite you to go to the [Data Definition - first steps](#Data-definition-‐-first-steps) page.
+
+For more in depth understanding of the configuration options for the catalog generation here is the API description.
 
 # Catalog
 
