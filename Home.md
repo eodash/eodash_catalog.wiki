@@ -35,7 +35,7 @@ The collection can be configured with following parameters:
 | **Satellite** | [string] | List of satellite strings that represent the collection |
 | **Sensor** | [string] | List of sensor strings that represent the collection |
 | **Agency** | [string] | List of agency strings that represent the collection |
-| **License** | [string] | Collection's license(s), either a [SPDX License identifier](https://spdx.org/licenses/), various if multiple licenses apply or proprietary for all other cases. |
+| **License** | string \| [License](#License) | Either a string for the Collection's [SPDX License identifier](https://spdx.org/licenses/) or if none apply a list of custom [License](#License) objects|
 | **Locations** | [[Locations](Locations)] | List of `locations` of the collection
 | **Provider** | [[Provider](Provider)] | List of `providers` of the collection
 | **Citation** | [Citation](#Citation) | Citation object containing information on citation aspects of data
@@ -44,6 +44,14 @@ The collection can be configured with following parameters:
 | **Subcollections** | [[Subcollections](Subcollections)] | List of `Subcollections` that are integrated into the defined collection. When used no `Resources` should be defined, thes Resources of the linked subcollections are used. |
 | **Resources** | [[Resource](Resource)] | REQUIRED (if no `Subcollections are specified) List of `resources` provided by the collection (typically will only be one resource) |
 | **Services** | [[Service](Service)] | List of `services` provided by the collection (typically will only be one service) |
+
+# License
+For custom licenses one or more license objects can be specified, the license objects allows following parameters:
+Element | Type | Description
+-- | -- | --
+Url | string | **Required** Url to location where license text can be located
+Type | string | [Media Type](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types/Common_types) string, defaults to `text/html` (for websites), other typical cases would be `application/pdf` for pdf documents
+Title | string | Descriptive title for the license
 
 # Citation
 
