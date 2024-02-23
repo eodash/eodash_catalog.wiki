@@ -35,7 +35,7 @@ The collection can be configured with following parameters:
 | **Satellite** | [string] | List of satellite strings that represent the collection |
 | **Sensor** | [string] | List of sensor strings that represent the collection |
 | **Agency** | [string] | List of agency strings that represent the collection |
-| **License** | string \| [License](#License) | Either a string for the Collection's [SPDX License identifier](https://spdx.org/licenses/) or if none apply a list of custom [License](#License) objects|
+| **License** | string \| [[License](#License)] | Either a string for the Collection's [SPDX License identifier](https://spdx.org/licenses/) or if none apply a list of custom [License](#License) objects|
 | **Locations** | [[Locations](Locations)] | List of `locations` of the collection
 | **Provider** | [[Provider](Provider)] | List of `providers` of the collection
 | **Citation** | [Citation](#Citation) | Citation object containing information on citation aspects of data
