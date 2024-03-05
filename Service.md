@@ -18,3 +18,18 @@ Currently two services are supported, Sentinel Hub's and VEDA's Statistical API.
 # XCube Server
 
 Does not have a special configuration. Eodash automatically infers /analytics endpoint parameters from the supplied values in Resources config key.
+
+# EOxHub Notebook
+|Element|Type|Description|
+|---|---|---|
+|Name|string| `EOxHub Notebook`|
+|Title|string| Descriptive title for the referenced algorithm|
+|Url|string| Url to notebook preview|
+
+Example
+```
+Services:
+  - Name: EOxHub Notebook
+    Title: Truck detection algorithm
+    Url: https://eurodatacube.com/notebooks/contributions/Detect_Trucks_Sentinel2.ipynb
+```
