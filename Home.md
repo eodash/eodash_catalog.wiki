@@ -43,7 +43,7 @@ The collection can be configured with following parameters:
 | **Subcollections** | [[Subcollections](Subcollections)] | List of `Subcollections` that are integrated into the defined collection. When used no `Resources` should be defined, thes Resources of the linked subcollections are used. |
 | **Resources** | [[Resource](Resource)] | REQUIRED (if no `Subcollections are specified) List of `resources` provided by the collection (typically will only be one resource) |
 | **Services** | [[Service](Service)] | List of `Service` objects provided by the collection (typically will only be one service) |
-| **References** | [[Reference](#Reference)] | List of `Reference` objects that further describe the collection |
+| **References** | [[Reference](Reference)] | List of `Reference` objects that further describe the collection |
 
 # License
 For custom licenses one or more license objects can be specified, the license objects allows following parameters:
