@@ -32,8 +32,7 @@ The collection can be configured with following parameters:
 | **Description** | string | Can be either a text string (allowing markdown) or relative path (which root is taken from the `assets_endpoint` configured for the catalog) to a markdown file (with .md extension) |
 | **Themes** | [string] | List of theme strings that represent the collection |
 | **Tags** | [string] | List of tag strings that represent the collection |
-| **Satellite** | [string] | List of satellite strings that represent the collection |
-| **Sensor** | [string] | List of sensor strings that represent the collection |
+| **DataSource** | [DataSource](#DataSource) | DataSource object defining sources of data |
 | **Agency** | [string] | List of agency strings that represent the collection |
 | **License** | string \| [[License](#License)] | Either a string for the Collection's [SPDX License identifier](https://spdx.org/licenses/) or if none apply a list of custom [License](#License) objects|
 | **Locations** | [[Locations](Locations)] | List of `locations` of the collection
