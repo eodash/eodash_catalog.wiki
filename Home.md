@@ -16,7 +16,20 @@ The file can be configured with following parameters:
 | **description**|string| Description added to catalog file. Markdown may be used for rich text representation.|
 | **endpoint**|string| Expected url where catalog will be deployed|
 | **assets_endpoint**|string| Url base path to where locations will be deployed|
-| **collections**|[string]| List of collections that will be part of the catalog, have to match file names of collections configured in the `collections` folder (without the extension)|
+| **collections**|[string]| List of collections and indicators that will be part of the catalog, have to match file names of collections and indicators configured in the `collections` and `indicators` folders (without the extension)|
+
+# Indicator
+
+An indicator can aggregate multiple collections. It can be defined by creating a yaml file in the `indicators` folder.
+The yaml filename (without extension needs to be added to the `collections` parameter of the catalog definition. Collections part of the indicator do not need to be added to the `collection` parameter.
+
+|Element|Type|Description|
+|---|---|---|
+| **Name** | string | Identifier used for the collection, should not match any other identifier of an indicator used in the same catalog. |
+| **Title** | string | Title used to describe the collection |
+| **EodashIdentifier** | string | Identifier that will be used within the eodash client |
+| **Description** | string | Can be either a text string (allowing markdown) or relative path (which root is taken from the `assets_endpoint` configured for the catalog) to a markdown file (with .md extension) |
+| **Collections** | [string] | List of collections that will be part of the catalog, have to match file names of collections configured in the `collections` folder (without the extension) |
 
 # Collection
 
