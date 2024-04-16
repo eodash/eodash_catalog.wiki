@@ -11,6 +11,8 @@ Different resources require different parameters but multiple are shared, still 
 
 # Sentinel Hub (SH)
 
+In order to integrate a SH dataset a client id and secret needs to be configured for catalog access, also the collection id is needed for BYOC datasets, not only the layer id.
+
 |Element|Type|Description|
 |---|---|---|
 |EndPoint|string| Url to resource endpoint, usually `https://services.sentinel-hub.com`|
