@@ -7,7 +7,7 @@ If the service is supported as described in the [Resource section](#resource) a 
 [assets repository](https://github.com/eurodatacube/eodash-assets).
 
 As quick non extensive reference here is a list with examples yaml files:
-* Dataset available through SentinelHub - [example] (https://github.com/eurodatacube/eodash-catalog/blob/main/collections/N1_SO2.yaml)
+* Dataset available through SentinelHub - [example](https://github.com/eurodatacube/eodash-catalog/blob/main/collections/N1_SO2.yaml)
 * Dataset available through WMS (with time dimension) - [example](https://github.com/eurodatacube/eodash-catalog/blob/main/collections/N1_NO2_jaxa.yaml)
 * Dataset available through VEDA (NASA) - [example for tiles](https://github.com/eurodatacube/eodash-catalog/blob/main/collections/NLK_lake_aral.yaml); [example for cogs](https://github.com/eurodatacube/eodash-catalog/blob/main/collections/N2_CO2_diff.yaml)
 * Data available through GeoDB in eodash format - [example](https://github.com/eurodatacube/eodash-catalog/blob/main/collections/GGI_N2O.yaml)
