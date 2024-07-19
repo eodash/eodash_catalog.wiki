@@ -15,7 +15,7 @@ As quick non extensive reference here is a list with examples yaml files:
 
 ## Data is provided raw
 If the data is not provided through a service but is accessible publicly and is small or in cloud optimized format and allows cross origin requests, integration can potentially be done by EOX and can be discussed.
-If one of these points does not apply the data needs to be copied (potentially reprocessed) and hosted through a supported service.
+If one of these points does not apply the data needs to be copied (potentially reprocessed) and hosted through a supported service. Afterwards it can be integrated as any other supported endpoint.
 
 ## Integration testing
 In order to independently test data integration following steps can be done.
