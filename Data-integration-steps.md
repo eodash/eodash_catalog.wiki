@@ -22,7 +22,7 @@ In order to independently test data integration following steps can be done.
 1. Create a branch in the [catalog repository](https://github.com/eurodatacube/eodash-catalog/) where the new collection yaml has been added
 2. Add the collection file name (without extension) to the [corresponding catalog definition](https://github.com/eurodatacube/eodash-catalog/tree/main/catalogs)
 3. Make sure any referenced assets have been added to the [assets repository](https://github.com/eurodatacube/eodash-assets)
-4. Create a pull request for the branch where the pull request text is (a space separated list) of the filename(s) (without extension) for the collections to be tested. 
+4. Create a pull request for the branch where the pull request text is (a space separated list) of the filename(s) (without extension) for the collections to be tested. For example for [ESA SO2](https://github.com/eurodatacube/eodash-catalog/blob/main/collections/N1_SO2.yaml) and [VEDA cogs](https://github.com/eurodatacube/eodash-catalog/blob/main/collections/N2_CO2_diff.yaml) it would be `N1_SO2 N2_CO2_diff`
 5. Check the automatic action was triggered and runs through successfully (it is referenced in the pull request but can also be found in the [Actions](https://github.com/eurodatacube/eodash-catalog/actions) page.
 6. Go to the staging or testing dashboard instance where you want to test the integration and add `?catalog=<branch_name>` to the url. <branch_name> being the name you gave to the branch. For example `https://testing-instance.eox.at/?catalog=integrationtest`.
 7. If all looks as expected request EOX to merge the pull request
