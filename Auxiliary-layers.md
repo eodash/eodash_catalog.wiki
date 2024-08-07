@@ -1,4 +1,4 @@
-## Auxiliary layers
+
 In addition to the indicator/collection layers, it is possible to define base and overlay layers for the catalog.
 This is defined globally for all the collections/indicators of the catalog, and can then be overwritten by any individual indicator/collection.
 
