@@ -32,8 +32,8 @@ The yaml filename (without extension needs to be added to the `collections` para
 | **EodashIdentifier** | string | Identifier that will be used within the eodash client |
 | **Description** | string | Can be either a text string (allowing markdown) or relative path (which root is taken from the `assets_endpoint` configured for the catalog) to a markdown file (with .md extension) |
 | **Collections** | [string] | List of collections that will be part of the catalog, have to match file names of collections configured in the `collections` folder (without the extension) |
-|**BaseLayers**| [layer definition](Auxiliary-layers#layer-defintion)[] | base layer definition list
-|**OverlayLayers**| [layer definition](Auxiliary-layers#layer-defintion)[] | overlay layer definition list
+|**BaseLayers**| [layer definition](Auxiliary-layers#layer-defintion)[] | Optional overwrite of default base layer definition list
+|**OverlayLayers**| [layer definition](Auxiliary-layers#layer-defintion)[] | Optional overwrite of default overlay layer definition list
 
 # Collection
 
