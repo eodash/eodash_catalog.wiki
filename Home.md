@@ -17,6 +17,8 @@ The file can be configured with following parameters:
 | **endpoint**|string| Expected url where catalog will be deployed|
 | **assets_endpoint**|string| Url base path to where locations will be deployed|
 | **collections**|[string]| List of collections and indicators that will be part of the catalog, have to match file names of collections and indicators configured in the `collections` and `indicators` folders (without the extension)|
+|**default_base_layers**|string|Optional relative path to baselayer definition file (see [Auxiliary layers](#auxiliary-layers) for more information)
+|**default_overlay_layers**|string|Optional relative path to overlay definition file (see [Auxiliary layers](#auxiliary-layers) for more information)
 
 # Indicator
 
