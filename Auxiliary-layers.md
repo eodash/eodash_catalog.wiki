@@ -21,7 +21,7 @@ In order to include the defined default base and overlay layers for the catalog,
 |default_base_layers|string|relative path to baselayer definition file
 |default_overlay_layers|string|relative path to overlay definition file
 
-### Overwrite default on indicator level
+### Indicator level overwrite
 On the indicator/collection definition 
 |Element|Type|Description|
 |-------|----|-----------|
