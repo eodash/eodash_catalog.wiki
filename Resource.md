@@ -106,3 +106,4 @@ This endpoint is intended to allow manually defining locations and times for pub
 |LayerId|string| WMTS Layer name | OCEANCOLOUR_ATL_BGC_L4_NRT_009_116 |
 |Variable|string| Variable to extract from the datacube | KNDVI | 
 |Dimensions|mapping| Mapping of key:value parameters to add to the WMTS request. Their services is adding new features often. [For latest guide, see here](https://help.marine.copernicus.eu/en/articles/6478168-how-to-use-wmts-to-visualize-data) | style: 'cmap:rainbow,range:0.03/50,noClamp,logScale' | 
+|Query|mapping| Optional mapping with two allowed keys: Start and End accepting a datetime string for limitting the start and end time of collection. |Start: "2018-01-01T00:00:00Z" End: "2022-12-31T00:00:00Z" | 
