@@ -12,6 +12,7 @@ As quick non extensive reference here is a list with examples yaml files:
 * Dataset available through VEDA (NASA) - [example for tiles](https://github.com/eurodatacube/eodash-catalog/blob/main/collections/NLK_lake_aral.yaml); [example for cogs](https://github.com/eurodatacube/eodash-catalog/blob/main/collections/N2_CO2_diff.yaml)
 * Data available through GeoDB in eodash format - [example](https://github.com/eurodatacube/eodash-catalog/blob/main/collections/GGI_N2O.yaml)
 * Data available through XCube Server - [example](https://github.com/eurodatacube/eodash-catalog/blob/main/collections/ESDL_Hydrology_SM.yaml)
+* Data available through Marine Copernicus Data Store - [example](https://github.com/gtif-cerulean/catalog/blob/main/collections/TOPAZ4_P1D_SITHICK.yaml)
 
 ## Data is provided raw
 If the data is not provided through a service but is accessible publicly and is small or in cloud optimized format and allows cross origin requests, integration can potentially be done by EOX and can be discussed.
