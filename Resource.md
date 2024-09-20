@@ -1,11 +1,12 @@
 
-Currently 6 different resource types are supported:
+Following resource types are supported:
 * SentinelHub - Allows integration of dataset 
 * GeoDB
 * GeoDB Vector Tile
 * WMS
-* VEDA
+* Visualization, Exploration, and Data Analysis (VEDA)
 * XCube Server
+* Copernicus Marine Data Store WMTS
 
 Different resources require different parameters but multiple are shared, still in order to help find the required ones they are described per resource type:
 
@@ -94,3 +95,14 @@ This endpoint is intended to allow manually defining locations and times for pub
 |Variable|string| Variable to extract from the datacube | KNDVI | 
 |ColormapName|string| Default colormap to use for tiles visualisation. See /colormaps.html endpoint of XCube server for available | rain | 
 |Rescale|[float,float]| Minimum and maximum values for rescaling the data | [0,5] | 
+
+# Copernicus Marine Data Store WMTS
+
+|Element|Type|Description|Example|
+|---|---|---|---|
+|EndPoint|string| Url to WMTS endpoint of dataset | https://wmts.marine.copernicus.eu/teroWmts/OCEANCOLOUR_ATL_BGC_L4_NRT_009_116/cmems_obs-oc_atl_bgc-plankton_nrt_l4-gapfree-multi-1km_P1D_202311|
+|Name|string| Fixed to `marinedatastore` |`marinedatastore`|
+|Type|string| Fixed to `WMTSCapabilities` | `WMTSCapabilities` |
+|LayerId|string| WMTS Layer name | OCEANCOLOUR_ATL_BGC_L4_NRT_009_116 |
+|Variable|string| Variable to extract from the datacube | KNDVI | 
+|Dimensions|mapping| Mapping of key:value parameters to add to the WMTS request. Their services is adding new features often. [For latest guide, see here](https://help.marine.copernicus.eu/en/articles/6478168-how-to-use-wmts-to-visualize-data) | style: 'cmap:rainbow,range:0.03/50,noClamp,logScale' | 
