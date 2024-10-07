@@ -61,6 +61,7 @@ The collection can be configured with following parameters:
 | **Resources** | [[Resource](Resource)] | REQUIRED (if no `Subcollections are specified) List of `resources` provided by the collection (typically will only be one resource) |
 | **Services** | [[Service](Service)] | List of `Service` objects provided by the collection (typically will only be one service) |
 | **References** | [[Reference](Reference)] | List of `Reference` objects that further describe the collection |
+| **Colorlegend** | [[Colorlegend](Colorlegend)] | `Colorlegend` object that describes how the colorlegend should be displayed |
 
 # License
 For custom licenses one or more license objects can be specified, the license objects allows following parameters:
