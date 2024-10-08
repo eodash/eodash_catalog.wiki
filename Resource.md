@@ -7,6 +7,7 @@ Following resource types are supported:
 * Visualization, Exploration, and Data Analysis (VEDA)
 * XCube Server
 * Copernicus Marine Data Store WMTS
+* rasdaman WCS
 
 Different resources require different parameters but multiple are shared, still in order to help find the required ones they are described per resource type:
 
@@ -107,3 +108,13 @@ This endpoint is intended to allow manually defining locations and times for pub
 |Variable|string| Variable to extract from the datacube | KNDVI | 
 |Dimensions|mapping| Mapping of key:value parameters to add to the WMTS request. Their services is adding new features often. [For latest guide, see here](https://help.marine.copernicus.eu/en/articles/6478168-how-to-use-wmts-to-visualize-data) | style: 'cmap:rainbow,range:0.03/50,noClamp,logScale' | 
 |Query|mapping| Optional mapping with two allowed keys: Start and End accepting a datetime string for limitting the start and end time of collection. |Start: "2018-01-01T00:00:00Z" End: "2022-12-31T00:00:00Z" | 
+
+# rasdaman WCS
+
+Assumes availability of WCS and WMS services under the provided endpoint.
+
+|Element|Type|Description|
+|---|---|---|
+|EndPoint|string| Url to OWS endpoint, e.g. https://exampleurl.org/ows|
+|Name|string| `rasdaman`|
+|CoverageId|string| Identifier of WCS Coverage (datacube) to be displayed|
