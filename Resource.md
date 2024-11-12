@@ -56,6 +56,8 @@ This endpoint is intended to allow manually defining locations and times for pub
 |Type|string| If WMS layer contains a time domain the type `Time` should be added to parse the capabilities of the service|
 |LayerId|string| Identifier of WMS layer to be displayed|
 |Styles|[string]| List of styles to be added to the request when visualizing the data|
+|Version|string| Optional version string (defaults to `1.3.0`), options are `1.1.0`.|
+|TileSize|number| Optional tilesize value to be used in requests (defaults to `512`)| 
 
 # VEDA
 |Element|Type|Description|
