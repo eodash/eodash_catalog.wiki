@@ -62,6 +62,7 @@ The collection can be configured with following parameters:
 | **Services** | [[Service](Service)] | List of `Service` objects provided by the collection (typically will only be one service) |
 | **References** | [[Reference](Reference)] | List of `Reference` objects that further describe the collection |
 | **Colorlegend** | [[Colorlegend](Colorlegend)] | `Colorlegend` object that describes how the colorlegend should be displayed |
+| **CollectionGroup**| string | (Optional) identifier that can be used to group collections/indicators in eodash using the `collection_group` property for grouping in the configuration |
 
 # License
 For custom licenses one or more license objects can be specified, the license objects allows following parameters:
