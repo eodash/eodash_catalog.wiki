@@ -20,3 +20,19 @@
 |**EndPoint**|string| optional: string used to identify the endpoint, e.g. `eoxhub_workspaces`|
 |**Body**|string| optional: if POST method used, Url to template to be used for request body|
 |**Flatstyle**|string| optional: Url to flatstyle definition that defines rendering of file on map (e.g. raster or vector results)|
+
+
+## Example
+```
+Process:
+  Name: harshness
+  JsonForm: https://santilland.github.io/process_example/definitions/harshness_form.json
+  EndPoints:
+    - Identifier: harshnesscollection
+      Url: https://harshness-map.gtif.eox.at/processes/execute-create-harshness/execution
+      Method: POST
+      EndPoint: eoxhub_workspaces
+      Body: https://santilland.github.io/process_example/definitions/harshness_body.json
+      Type: image/tiff
+      Flatstyle: https://santilland.github.io/process_example/definitions/harshness_style.json
+```
