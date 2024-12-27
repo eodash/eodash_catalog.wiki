@@ -6,7 +6,7 @@
 |**Name**|string|**required** Name describing the process|
 | **JsonForm**|string|**required** Url to the Json form definition file|
 | **VegaDefinition**|string| optional: Url to VEGA Chart definition file, only needed if results are to be visualized in chart|
-|**EndPoints**|[EndPoint]| List of (API) processing Endpoints| 
+|**EndPoints**|[[EndPoint](#EndPoint)]| List of (API) processing Endpoints| 
 
 
 ## EndPoint
