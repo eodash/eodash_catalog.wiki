@@ -1,14 +1,15 @@
 
 Following resource types are supported:
-* SentinelHub - Allows integration of dataset 
-* GeoDB
-* GeoDB Vector Tile
-* WMS
-* Visualization, Exploration, and Data Analysis (VEDA)
-* XCube Server
-* Copernicus Marine Data Store WMTS
-* rasdaman WCS
-* [Raw sources](#Raw_Sources):
+* [SentinelHub](#sentinel-hub-sh)
+* [SentinelHub WMS](#sentinel-hub-wms)
+* [GeoDB](#geodb)
+* [GeoDB Vector Tile](#geodb-vector-tile)
+* [WMS](#WMS)
+* [VEDA](#veda) - Visualization, Exploration, and Data Analysis
+* [XCube Server](#xcube-server)
+* [Copernicus Marine Data Store WMTS](#copernicus-marine-data-store-wmts)
+* [rasdaman WCS](#rasdaman-wcs)
+* [Raw sources](#raw-sources):
   - COG source
   - GeoJSON source
   - FlatGeobuf source
