@@ -27,6 +27,7 @@ In order to integrate a SH dataset a client id and secret needs to be configured
 |Type|string| Can either be `byoc` or `zarr` depending on the data type used for the collection|
 |CollectionId|string| Identifier of the underlying dataset in SH (looks like a hash)|
 |LayerId|string| Identifier for configured visualization (WMS) layer in SH |
+|Attribution|string| Optional attribution string for defined data |
 
 # Sentinel Hub WMS
 This endpoint is intended to allow manually defining locations and times for public sentinelhub collections. This is a very specific use case that will probably not be needed by an external integrator.
@@ -38,6 +39,7 @@ This endpoint is intended to allow manually defining locations and times for pub
 |Name|string| `Sentinel Hub WMS`|
 |CollectionId|string| Identifier of the underlying [public dataset in SH](https://collections.sentinel-hub.com/) |
 |LayerId|string| Identifier for configured visualization (WMS) layer in SH |
+|Attribution|string| Optional attribution string for defined data |
 
 
 # GeoDB 
@@ -63,6 +65,7 @@ This endpoint is intended to allow manually defining locations and times for pub
 |Styles|[string]| List of styles to be added to the request when visualizing the data|
 |Version|string| Optional version string (defaults to `1.3.0`), options are `1.1.0`.|
 |TileSize|number| Optional tilesize value to be used in requests (defaults to `512`)| 
+|Attribution|string| Optional attribution string for defined data |
 
 # VEDA
 |Element|Type|Description|
@@ -76,6 +79,7 @@ This endpoint is intended to allow manually defining locations and times for pub
 |Bidx|int| Required if using type `cog` Band index for data, usually will be 1 |
 |Assets|[string]| Required for type `tiles` List of assets to be used for tiles|
 |ColorFormula|string| Required for type `tiles` colorformula to be applied for rendering of tiles|
+|Attribution|string| Optional attribution string for defined data |
 
 # GeoDB Vector Tile
 |Element|Type|Description|
@@ -90,6 +94,7 @@ This endpoint is intended to allow manually defining locations and times for pub
 |TimeKey|string|Identifier of table parameter that contains time information|
 |MatchKey|string|Identifier of table parameter that will be used to match with vector tile features|
 |Parameters|[string]|List of parameter identifiers which will be retrieved from the database|
+|Attribution|string| Optional attribution string for defined data |
 
 # XCube Server
 
@@ -103,6 +108,7 @@ This endpoint is intended to allow manually defining locations and times for pub
 |Variable|string| Variable to extract from the datacube | KNDVI | 
 |ColormapName|string| Default colormap to use for tiles visualisation. See /colormaps.html endpoint of XCube server for available | rain | 
 |Rescale|[float,float]| Minimum and maximum values for rescaling the data | [0,5] | 
+|Attribution|string| Optional attribution string for defined data |
 
 # Copernicus Marine Data Store WMTS
 
@@ -115,6 +121,7 @@ This endpoint is intended to allow manually defining locations and times for pub
 |Variable|string| Variable to extract from the datacube | KNDVI | 
 |Dimensions|mapping| Mapping of key:value parameters to add to the WMTS request. Their services is adding new features often. [For latest guide, see here](https://help.marine.copernicus.eu/en/articles/6478168-how-to-use-wmts-to-visualize-data) | style: 'cmap:rainbow,range:0.03/50,noClamp,logScale' | 
 |Query|mapping| Optional mapping with two allowed keys: Start and End accepting a datetime string for limitting the start and end time of collection. |Start: "2018-01-01T00:00:00Z" End: "2022-12-31T00:00:00Z" | 
+|Attribution|string| Optional attribution string for defined data |
 
 # rasdaman WCS
 
@@ -136,6 +143,7 @@ For cloud optimized files available publicly online. Can be vector or raster dat
 |Style|string| Url to style open layer flat style file used for rendering resource|
 |BBox|[number]| Bounding box coordinates for the data defined as part of the TimeEntries |
 |TimeEntries|[TimeEntry]| List of TimeEntry objects |
+|Attribution|string| Optional attribution string for defined data |
 
 ## TimeEntry
 
@@ -143,6 +151,7 @@ For cloud optimized files available publicly online. Can be vector or raster dat
 |---|---|---|
 |Time|string| Datetime string in [ISO_8601](https://en.wikipedia.org/wiki/ISO_8601) format |
 |Assets|[Asset]| List of Asset items that have `Identifier`: String to be used as asset identifier; `File`: Url to the online available file resource|
+|Attribution|string| Optional attribution string for defined data |
 
 ### Example
 ```
