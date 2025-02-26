@@ -98,6 +98,8 @@ This endpoint is intended to allow manually defining locations and times for pub
 
 # XCube Server
 
+Example xcube datacube server endpoint https://api.earthsystemdatalab.net/api/ogc/collections/datacubes
+
 |Element|Type|Description|Example|
 |---|---|---|---|
 |EndPoint|string| Url to XCube Server API endpoint | https://sampleurl.com/api|
