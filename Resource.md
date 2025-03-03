@@ -1,5 +1,9 @@
 
 Following resource types are supported:
+* [Raw sources](#raw-sources):
+  - COG source
+  - GeoJSON source
+  - FlatGeobuf source
 * [SentinelHub](#sentinel-hub-sh)
 * [SentinelHub WMS](#sentinel-hub-wms)
 * [GeoDB](#geodb)
@@ -9,12 +13,43 @@ Following resource types are supported:
 * [XCube Server](#xcube-server)
 * [Copernicus Marine Data Store WMTS](#copernicus-marine-data-store-wmts)
 * [rasdaman WCS](#rasdaman-wcs)
-* [Raw sources](#raw-sources):
-  - COG source
-  - GeoJSON source
-  - FlatGeobuf source
+
 
 Different resources require different parameters but multiple are shared, still in order to help find the required ones they are described per resource type:
+
+# Raw sources
+
+For cloud optimized files available publicly online. Can be vector or raster data.
+
+|Element|Type|Description|
+|---|---|---|
+|Name|string| Resource name, can be either `COG source`, `GeoJSON source`, or `FlatGeobuf source`|
+|Style|string| Url to style open layer flat style file used for rendering resource|
+|BBox|[number]| Bounding box coordinates for the data defined as part of the TimeEntries |
+|TimeEntries|[TimeEntry]| List of TimeEntry objects |
+|Attribution|string| Optional attribution string for defined data |
+
+## TimeEntry
+
+|Element|Type|Description|
+|---|---|---|
+|Time|string| Datetime string in [ISO_8601](https://en.wikipedia.org/wiki/ISO_8601) format |
+|Assets|[Asset]| List of Asset items that have `Identifier`: String to be used as asset identifier; `File`: Url to the online available file resource|
+|Attribution|string| Optional attribution string for defined data |
+
+### Example
+```
+Resources:
+  - Name: FlatGeobuf source
+    Style: https://url.to/style.json
+    Bbox: [-50, 59, -39, 65]
+    TimeEntries:
+      - Time: "20240813T200000Z"
+        Assets:
+          - Identifier: "20240813T200000Z"
+            File: https://url.to/flatgeobuffile.fgb
+```
+
 
 # Sentinel Hub (SH)
 
@@ -135,35 +170,3 @@ Assumes availability of WCS and WMS services under the provided endpoint.
 |Name|string| `rasdaman`|
 |CoverageId|string| Identifier of WCS Coverage (datacube) to be displayed|
 
-# Raw sources
-
-For cloud optimized files available publicly online. Can be vector or raster data.
-
-|Element|Type|Description|
-|---|---|---|
-|Name|string| Resource name, can be either `COG source`, `GeoJSON source`, or `FlatGeobuf source`|
-|Style|string| Url to style open layer flat style file used for rendering resource|
-|BBox|[number]| Bounding box coordinates for the data defined as part of the TimeEntries |
-|TimeEntries|[TimeEntry]| List of TimeEntry objects |
-|Attribution|string| Optional attribution string for defined data |
-
-## TimeEntry
-
-|Element|Type|Description|
-|---|---|---|
-|Time|string| Datetime string in [ISO_8601](https://en.wikipedia.org/wiki/ISO_8601) format |
-|Assets|[Asset]| List of Asset items that have `Identifier`: String to be used as asset identifier; `File`: Url to the online available file resource|
-|Attribution|string| Optional attribution string for defined data |
-
-### Example
-```
-Resources:
-  - Name: FlatGeobuf source
-    Style: https://url.to/style.json
-    Bbox: [-50, 59, -39, 65]
-    TimeEntries:
-      - Time: "20240813T200000Z"
-        Assets:
-          - Identifier: "20240813T200000Z"
-            File: https://url.to/flatgeobuffile.fgb
-```
