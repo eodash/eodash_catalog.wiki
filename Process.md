@@ -1,3 +1,6 @@
+Process key is a generic definition of possible processing capabilities of an API with a flexible way to describe an endpoint with their processing parameters. These parameters are then translated to UI input fields by a jsonform definition.
+
+Outputs of a process can be for example a set of geometries which needs a styling definition as a separate linked style file or a [vega definition](https://vega.github.io/vega/) for configuring a chart for a time series analysis of temperature variable for a user-chosen bounding box.
 
 ## Process
 
