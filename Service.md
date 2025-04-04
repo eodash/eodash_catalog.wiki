@@ -1,4 +1,8 @@
-Currently two services are supported, Sentinel Hub's and VEDA's Statistical API. When adding the service section the corresponding Endpoint is expected to be configured. So if VEDA's statistical service is added it can only be done if the VEDA endpoint has also been added to the configuration.
+Service key defines availability and options of other auxiliary services provided by the resource provider for example statistical API or a Jupyter notebook storage library.
+
+When adding the service section the corresponding Endpoint is expected to be configured.
+
+So if VEDA's statistical service is added it can only be done if the VEDA endpoint has also been added to the configuration as [Resource](https://github.com/eodash/eodash_catalog/wiki/Resource).
 
 # Statistical API (SH)
 |Element|Type|Description|
