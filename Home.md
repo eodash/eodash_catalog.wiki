@@ -3,6 +3,8 @@ The configuration options are in the process of being formalized, changes can be
 
 If you are here to learn how to provide information for data integrations we invite you to go to the [Data Definition - first steps](#Data-definition-‐-first-steps) page.
 
+Formalized JSON schema is present in [eodash schemas repository](https://github.com/eodash/eodash-schemas)
+
 For more in depth understanding of the configuration options for the catalog generation here is the API description.
 
 # Catalog
