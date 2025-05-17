@@ -66,7 +66,7 @@ In order to integrate a SH dataset a client id and secret needs to be configured
 
 # Sentinel Hub WMS
 This endpoint is intended to allow manually defining locations and times for public sentinelhub collections. This is a very specific use case that will probably not be needed by an external integrator.
-*Requires Locations definition which provide areas and times!*
+*Requires [Locations definition](https://github.com/eodash/eodash_catalog/wiki/Locations) which provide areas and times!*
 
 |Element|Type|Description|
 |---|---|---|
