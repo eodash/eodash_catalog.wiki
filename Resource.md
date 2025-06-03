@@ -114,6 +114,7 @@ This endpoint is intended to allow manually defining locations and times for pub
 |Bidx|int| Required if using type `cog` Band index for data, usually will be 1 |
 |Assets|[string]| Required for type `tiles` List of assets to be used for tiles|
 |ColorFormula|string| Required for type `tiles` colorformula to be applied for rendering of tiles|
+|Nodata|number| Optional nodata override on source data |
 |Attribution|string| Optional attribution string for defined data |
 
 # GeoDB Vector Tile
