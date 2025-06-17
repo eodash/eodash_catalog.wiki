@@ -28,8 +28,8 @@ Outputs of a process can be for example a set of geometries which needs a stylin
 
 |Element|Type|Description|
 |---|---|---|
-|**Identifier**|string|**required** Identifier string used for Output mapping - must match the key in process output JSON|
-|**Url**|string|**required** Flatstyle URL|
+|**Identifier**|string|**required**| Identifier string used for Output mapping - must match the key in process output JSON|
+|**Url**|string|**required**| Flatstyle URL|
 
 
 ## Example
