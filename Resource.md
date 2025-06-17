@@ -87,6 +87,18 @@ This endpoint is intended to allow manually defining locations and times for pub
 |CollectionId|string| Identifier of the table/collection containing the data|
 |AdditionalQueryString|string| Optional query parameters to be appended to the postgrest query |
 |IdKey|string| Optional name of column to use for value of ID of the STAC Item. Default value: `city` |
+|InputData|[InputData Object]|List of input data object that can be matched against the input_data field identifier parameter available in geodb, in order to visualize this in eodash instance `Locations: True` needs to be added to the collection configuration |
+
+## InputData Object
+
+|Element|Type|Description|
+|---|---|---|
+|Identifier|string|Identifier to be matched against input_data field in geodb|
+|Url|string|Url for the service to be used|
+|Type|string|Tested with `WMS|
+|Layers|string|String with comma separated layers to be used (for WMS case)|
+|TimeDelta|number| Optional parameter interpreted as minuted delta, if datetime requested is expected to be an interval instead of just a timestamp|
+
 
 
 # WMS
