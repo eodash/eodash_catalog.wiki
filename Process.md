@@ -22,7 +22,14 @@ Outputs of a process can be for example a set of geometries which needs a stylin
 |**Method**|string| optional: defaults to GET, method used for query|
 |**EndPoint**|string| optional: string used to identify the endpoint, e.g. `eoxhub_workspaces`|
 |**Body**|string| optional: if POST method used, Url to template to be used for request body|
-|**Flatstyle**|string| optional: Url to flatstyle definition that defines rendering of file on map (e.g. raster or vector results)|
+|**Flatstyle**|string/[Flatstyle]| optional: Either a string with url to flatstyle definition that defines rendering of file on map (e.g. raster or vector results) or an array of Flatstyle objects with mapping of |
+
+## Flatstyle
+
+|Element|Type|Description|
+|---|---|---|
+|**Identifier**|string|**required** Identifier string used for Output mapping - must match the key in process output JSON|
+|**Url**|string|**required** Flatstyle URL|
 
 
 ## Example
