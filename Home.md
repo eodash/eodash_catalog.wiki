@@ -37,6 +37,7 @@ The yaml filename (without extension needs to be added to the `collections` para
 | **Disable** | [string] | Optional list of collections (as defined in **Collections**) which should load as initially disabled in the dashboard layer control | 
 |**BaseLayers**| [[layer definition](Auxiliary-layers#layer-defintion)] | Optional overwrite of default base layer definition list
 |**OverlayLayers**| [[layer definition](Auxiliary-layers#layer-defintion)] | Optional overwrite of default overlay layer definition list
+|**Process**|[Process](Process)|Process definition defining expected inputs, endpoint(s) to be queried, and how to visualize results (chart or on map)| 
 
 # Collection
 
@@ -66,6 +67,7 @@ The collection can be configured with following parameters:
 | **References** | [[Reference](Reference)] | List of `Reference` objects that further describe the collection |
 | **Colorlegend** | [[Colorlegend](Colorlegend)] | `Colorlegend` object that describes how the colorlegend should be displayed |
 | **CollectionGroup**| string | (Optional) identifier that can be used to group collections/indicators in eodash using the `collection_group` property for grouping in the configuration |
+|**Process**|[Process](Process)|Process definition defining expected inputs, endpoint(s) to be queried, and how to visualize results (chart or on map)| 
 
 # License
 For custom licenses one or more license objects can be specified, the license objects allows following parameters:
