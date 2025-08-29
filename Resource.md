@@ -15,7 +15,14 @@ Following resource types are supported:
 * [rasdaman WCS](#rasdaman-wcs)
 
 
-Different resources require different parameters but multiple are shared, still in order to help find the required ones they are described per resource type:
+All resources share following properties:
+
+|Element|Type|Description|
+|---|---|---|
+|DataProjection|[Projection](Projection)| Projection in which the resource is provided|
+
+
+Further parameters (even if shared) are listed per resource type to make clear what is needed to define that specific resource type.
 
 # Raw sources
 
