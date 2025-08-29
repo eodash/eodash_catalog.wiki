@@ -38,6 +38,7 @@ The yaml filename (without extension needs to be added to the `collections` para
 |**BaseLayers**| [[layer definition](Auxiliary-layers#layer-defintion)] | Optional overwrite of default base layer definition list
 |**OverlayLayers**| [[layer definition](Auxiliary-layers#layer-defintion)] | Optional overwrite of default overlay layer definition list
 |**Process**|[Process](Process)|Process definition defining expected inputs, endpoint(s) to be queried, and how to visualize results (chart or on map)| 
+|**MapProjection**|[Projection](Projection)|Projection that should be used to visualize indicator on map| 
 
 # Collection
 
@@ -107,3 +108,12 @@ Citation:
 ```
 
 
+## Projection
+
+Object to define projection of either data [Resource](Resource) -> `DataProjection` or which projection should be used to show indicator on map -> `MapProjection`
+
+Element | Type | Description
+-- | -- | --
+name | string | **Required**: Name of the projection. If only name is used (no def), then a named proj4 projections has to be specified: `EPSG:4326`, `EPSG:4269`, `EPSG:3857`, `EPSG:32601` to `EPSG:32660` (WGS84 / UTM zones 1 to 60 North), `EPSG:32701` to `EPSG:32760` (WGS84 / UTM zones 1 to 60 South)
+def | string | Optionally the def proj4 string can be provided; e.g. \"+proj=longlat +ellps=WGS84 +datum=WGS84 +no_defs\"
+extent | string | Optionally also the valid extent can be provided in the projected coordinates [minX, minY, maxX, maxY]
