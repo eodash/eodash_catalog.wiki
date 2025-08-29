@@ -69,6 +69,7 @@ The collection can be configured with following parameters:
 | **Colorlegend** | [[Colorlegend](Colorlegend)] | `Colorlegend` object that describes how the colorlegend should be displayed |
 | **CollectionGroup**| string | (Optional) identifier that can be used to group collections/indicators in eodash using the `collection_group` property for grouping in the configuration |
 |**Process**|[Process](Process)|Process definition defining expected inputs, endpoint(s) to be queried, and how to visualize results (chart or on map)| 
+|**MapProjection**|[Projection](Projection)|Projection that should be used to visualize collection on map| 
 
 # License
 For custom licenses one or more license objects can be specified, the license objects allows following parameters:
