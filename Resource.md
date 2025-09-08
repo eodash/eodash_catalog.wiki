@@ -7,6 +7,7 @@ Following resource types are supported:
 * [SentinelHub](#sentinel-hub-sh)
 * [SentinelHub WMS](#sentinel-hub-wms)
 * [GeoDB](#geodb)
+* [GeoDB Features](#geodb-features)
 * [GeoDB Vector Tile](#geodb-vector-tile)
 * [WMS](#WMS)
 * [VEDA](#veda) - Visualization, Exploration, and Data Analysis
@@ -92,10 +93,27 @@ This endpoint is intended to allow manually defining locations and times for pub
 |Name|string| `GeoDB`|
 |Database|string| Identifier of the database containing the collection in geoDB|
 |CollectionId|string| Identifier of the table/collection containing the data|
+|Style|string|Url to style open layer flat style file (relative to assets or absolute) used for rendering the features|
 |FeatureCollection|string|Optional identifier for geoDB collection that holds the detections/features represented by the original selection|
 |AdditionalQueryString|string| Optional query parameters to be appended to the postgrest query |
 |IdKey|string| Optional name of column to use for value of ID of the STAC Item. Default value: `city` |
 |InputData|[InputData Object]|List of input data object that can be matched against the input_data field identifier parameter available in geodb, in order to visualize this in eodash instance `Locations: True` needs to be added to the collection configuration |
+
+# GeoDB Features
+
+Special case to visualize geoDB data as features on the map. eodash requires data to have a time property.
+
+|Element|Type|Description|
+|---|---|---|
+|EndPoint|string| Url to GeoDB instance, usually https://xcube-geodb.brockmann-consult.de/<instance>/<instanceId>|
+|Name|string| `GeoDB Features`|
+|Database|string| Identifier of the database containing the collection in geoDB|
+|TimeParameter|string|Identifier for the geoDB property that should be used to extract time information of the features|
+|CollectionId|string| Identifier of the table/collection containing the data|
+|Query|string| Query to be used to fetch the features, e.g. `select=geometry&date=like.{{date_time}}%`|
+|Aggregation|string| How should feature be aggregated, can be either `hour`, `day`, `month`, `year`|
+|Style|string|Url to style open layer flat style file (relative to assets or absolute) used for rendering the features|
+|OverwriteBBox|[number]|Bounding box coordinates to use for the data|
 
 ## InputData Object
 
