@@ -92,6 +92,7 @@ This endpoint is intended to allow manually defining locations and times for pub
 |Name|string| `GeoDB`|
 |Database|string| Identifier of the database containing the collection in geoDB|
 |CollectionId|string| Identifier of the table/collection containing the data|
+|FeatureCollection|string|Optional identifier for geoDB collection that holds the detections/features represented by the original selection|
 |AdditionalQueryString|string| Optional query parameters to be appended to the postgrest query |
 |IdKey|string| Optional name of column to use for value of ID of the STAC Item. Default value: `city` |
 |InputData|[InputData Object]|List of input data object that can be matched against the input_data field identifier parameter available in geodb, in order to visualize this in eodash instance `Locations: True` needs to be added to the collection configuration |
