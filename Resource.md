@@ -93,6 +93,7 @@ This endpoint is intended to allow manually defining locations and times for pub
 |Name|string| `GeoDB`|
 |Database|string| Identifier of the database containing the collection in geoDB|
 |CollectionId|string| Identifier of the table/collection containing the data|
+|MapTimesCollection|string| Optional parameter to specify another collection which will be used for getting map times based on match of aoi_id (used for E13d)
 |Style|string|Url to style open layer flat style file (relative to assets or absolute) used for rendering the features|
 |FeatureCollection|string|Optional identifier for geoDB collection that holds the detections/features represented by the original selection|
 |AdditionalQueryString|string| Optional query parameters to be appended to the postgrest query |
