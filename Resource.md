@@ -32,7 +32,7 @@ For cloud optimized files available publicly online. Can be vector or raster dat
 
 |Element|Type|Description|
 |---|---|---|
-|Name|string| Resource name, can be either `COG source`, `GeoJSON source`, or `FlatGeobuf source`|
+|Name|string| Resource name, can be either `COG source`, `GeoJSON source`, `FlatGeobuf source` or `vectortile source`|
 |Style|string| Url to style open layer flat style file used for rendering resource|
 |BBox|[number]| Bounding box coordinates for the data defined as part of the TimeEntries |
 |TimeEntries|[TimeEntry]| List of TimeEntry objects |
