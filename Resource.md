@@ -4,6 +4,7 @@ Following resource types are supported:
   - COG source
   - GeoJSON source
   - FlatGeobuf source
+  - vectortile source
 * [SentinelHub](#sentinel-hub-sh)
 * [SentinelHub WMS](#sentinel-hub-wms)
 * [GeoDB](#geodb)
