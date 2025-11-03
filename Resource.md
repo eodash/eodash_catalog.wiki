@@ -34,6 +34,7 @@ For cloud optimized files available publicly online. Can be vector or raster dat
 |---|---|---|
 |Name|string| Resource name, can be either `COG source`, `GeoJSON source`, `FlatGeobuf source` or `vectortile source`|
 |Style|string| Url to style open layer flat style file used for rendering resource|
+|idProperty|string| Optional Used for vectortile source to pass through an [idProperty](https://openlayers.org/en/latest/apidoc/module-ol_format_MVT-MVT.html) value |
 |BBox|[number]| Bounding box coordinates for the data defined as part of the TimeEntries |
 |TimeEntries|[TimeEntry]| List of TimeEntry objects |
 |Attribution|string| Optional attribution string for defined data |
