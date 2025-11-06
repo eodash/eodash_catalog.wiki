@@ -50,7 +50,7 @@ The collection can be configured with following parameters:
 | **Name** | string | Identifier used for the collection, should not match any other identifier of a collection used in the same catalog. |
 | **Title** | string | Title used to describe the collection |
 | **EodashIdentifier** | string | Identifier that will be used within the eodash client |
-| **Subtitle** | string | Possible subtitle text (currently not represented in eodash client) |
+| **Subtitle** | string | Possible subtitle text shown on a card in list of indicators |
 | **Description** | string | Can be either a text string (allowing markdown) or relative path (which root is taken from the `assets_endpoint` configured for the catalog) to a markdown file (with .md extension) |
 | **Themes** | [string] | List of theme strings that represent the collection |
 | **Tags** | [string] | List of tag strings that represent the collection |
@@ -66,6 +66,7 @@ The collection can be configured with following parameters:
 | **Resources** | [[Resource](Resource)] | REQUIRED (if no `Subcollections are specified) List of `resources` provided by the collection (typically will only be one resource) |
 | **Services** | [[Service](Service)] | List of `Service` objects provided by the collection (typically will only be one service) |
 | **References** | [[Reference](Reference)] | List of `Reference` objects that further describe the collection |
+| **Stories** | [[Story](Story)] | List of `Story` objects which this collection is used in. Will be added as an Asset |
 | **Colorlegend** | [[Colorlegend](Colorlegend)] | `Colorlegend` object that describes how the colorlegend should be displayed |
 | **CollectionGroup**| string | (Optional) identifier that can be used to group collections/indicators in eodash using the `collection_group` property for grouping in the configuration |
 |**Process**|[Process](Process)|Process definition defining expected inputs, endpoint(s) to be queried, and how to visualize results (chart or on map)| 
