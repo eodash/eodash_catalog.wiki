@@ -39,6 +39,7 @@ For cloud optimized files available publicly online. Can be vector or raster dat
 |BBox|[number]| Bounding box coordinates for the data defined as part of the TimeEntries |
 |TimeEntries|[TimeEntry]| List of TimeEntry objects |
 |Attribution|string| Optional attribution string for defined data |
+|MergeAssets|boolean|Optional way how to disable merging of multiple assets of the same type into one feature
 |ParquetSource|string| Optional url pointing to compatible parquet file. (If used: TimeEntries array needs to be empty, no need to define Style property)  |
 
 ## TimeEntry
