@@ -9,7 +9,6 @@ Following resource types are supported:
 * [SentinelHub WMS](#sentinel-hub-wms)
 * [GeoDB](#geodb)
 * [GeoDB Features](#geodb-features)
-* [GeoDB Vector Tile](#geodb-vector-tile)
 * [WMS](#WMS)
 * [VEDA](#veda) - Visualization, Exploration, and Data Analysis
 * [XCube Server](#xcube-server)
@@ -159,21 +158,6 @@ Special case to visualize geoDB data as features on the map. eodash requires dat
 |Assets|[string]| Required for type `tiles` List of assets to be used for tiles|
 |ColorFormula|string| Required for type `tiles` colorformula to be applied for rendering of tiles|
 |Nodata|number| Optional nodata override on source data |
-|Attribution|string| Optional attribution string for defined data |
-
-# GeoDB Vector Tile
-|Element|Type|Description|
-|---|---|---|
-|EndPoint|string| Url to geoserver instance endpoint, https://xcube-geodb.brockmann-consult.de/geoserver/<instance_id>/gwc/service/tms/1.0.0/|
-|Name|string| `GeoDB Vector Tiles`|
-|DBEndpoint|string| Url to geodb postgrest endpoint, https://xcube-geodb.brockmann-consult.de/<instance>/<instance_id>/|
-|Source|string| Identifier of table containing the data to be rendered as fill color of features|
-|Instance|string| GeoDB instance identifier|
-|Database|string| Identifier geoDB Database identifier|
-|CollectionId|string| Identifier of collection containing vector feature information of vector tiles|
-|TimeKey|string|Identifier of table parameter that contains time information|
-|MatchKey|string|Identifier of table parameter that will be used to match with vector tile features|
-|Parameters|[string]|List of parameter identifiers which will be retrieved from the database|
 |Attribution|string| Optional attribution string for defined data |
 
 # XCube Server
