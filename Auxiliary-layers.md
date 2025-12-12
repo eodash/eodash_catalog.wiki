@@ -16,7 +16,7 @@ Two yaml files can be created to list either base layers or overlays to be inclu
 |Style|string|Optional Url to style open layer flat style file used for rendering resource|
 |idProperty|string| Optional Used for vectortile source to pass through an [idProperty MVT](https://openlayers.org/en/latest/apidoc/module-ol_format_MVT-MVT.html) value |
 |layers|[string]| Optional Names of layers to read from vector tile layer - see [layers MVT](https://openlayers.org/en/latest/apidoc/module-ol_format_MVT-MVT.html) |
-| **Colorlegend** | [[Colorlegend](Colorlegend)] | `Colorlegend` object that describes how the colorlegend should be displayed |
+| Colorlegend | [[Colorlegend](Colorlegend)] | `Colorlegend` object that describes how the colorlegend should be displayed |
 
 ### Catalog integration
 In order to include the defined default base and overlay layers for the catalog, following parameters need to be set in the catalog configuration:
