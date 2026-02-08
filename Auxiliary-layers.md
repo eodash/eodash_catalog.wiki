@@ -12,10 +12,11 @@ Two yaml files can be created to list either base layers or overlays to be inclu
 |url|string|**required**: URL of service endpoint of data |
 |Attribution|string(html)|recommended: Text to be shown as attribution information for the layer, can include HTML elements|
 |visible|boolean|(true/false) defaults to true: for baselayers only one should be set to true, rest to false|
-|protocol|string|**required**: protocol used for accessing the endpoint defined by url, example xyz/vector-tile|
+|protocol|string|**required**: protocol used for accessing the endpoint defined by url, can be one of `xyz`, `wms`, `wmts`, `vector-tile`, `mapbox-style-document`|
 |Style|string|Optional Url to style open layer flat style file used for rendering resource|
 |idProperty|string| Optional Used for vectortile source to pass through an [idProperty MVT](https://openlayers.org/en/latest/apidoc/module-ol_format_MVT-MVT.html) value |
 |layers|[string]| Optional Names of layers to read from vector tile layer - see [layers MVT](https://openlayers.org/en/latest/apidoc/module-ol_format_MVT-MVT.html) |
+|applyOptions|object| Optional applyOptions to pass to the ol-mapbox-style [apply function](https://openlayers.org/ol-mapbox-style/functions/apply.html) |
 | Colorlegend | [[Colorlegend](Colorlegend)] | `Colorlegend` object that describes how the colorlegend should be displayed |
 |DataProjection|[Projection](Projection)| Projection in which the resource is provided|
 
