@@ -1,3 +1,5 @@
+# eodash_catalog Wiki
+
 This wiki is intended to document the possible configuration options for the STAC catalog generator.
 The configuration options are in the process of being formalized, changes can be expected.
 
