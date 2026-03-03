@@ -6,6 +6,7 @@ Outputs of a process can be for example a set of geometries which needs a stylin
 
 |Element|Type|Description|
 |---|---|---|
+|**Name**|string|Optional Name describing the process|
 | **JsonForm**|string|**required** Url to the Json form definition file|
 | **VegaDefinition**|string| optional: Url to VEGA Chart definition file, only needed if results are to be visualized in chart|
 |**EndPoints**|[[EndPoint](#EndPoint)]| List of (API) processing Endpoints| 
