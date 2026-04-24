@@ -9,5 +9,5 @@ Based on [color-legend-element](https://clhenrick.github.io/color-legend-element
 |domain|[number \| string]| List of domain entries, usually minimum and maximum value of domain, list of strings when using `categorical` `scaletype` |
 |tickFormat|string| Expression of how numbers should be formatted, e.g. ".0f" |
 |tickValues|[number]| List of numbers for which tick values should be shown |
-|scaleType|string|Can be `continuous`, `discrete`, `threshold`, `categorical` |
+|scaleType|string|Can be `continuous`, `discrete`, `threshold`, `categorical`, `log10` |
 |markType|string| Can be `rect`, `circle`, `line`: When using `categorical` type allows to define symbol to be used |
