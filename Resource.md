@@ -21,7 +21,7 @@ All resources share following properties:
 
 |Element|Type|Description|
 |---|---|---|
-|DataProjection|[Projection](Projection)| Projection in which the resource is provided|
+|DataProjection|[Projection](Projection)| Projection in which the resource is provided or requested|
 
 
 Further parameters (even if shared) are listed per resource type to make clear what is needed to define that specific resource type.
@@ -145,6 +145,7 @@ Special case to visualize geoDB data as features on the map. eodash requires dat
 |Styles|[string]| List of styles to be added to the request when visualizing the data|
 |Version|string| Optional version string (defaults to `1.3.0`), options are `1.1.0`.|
 |TileSize|number| Optional tilesize value to be used in requests (defaults to `512`)| 
+|Rasterform|string, object, boolean| Interactive form configuration for visualization parameters (sliders, dropdowns). Set to `false` to disable completely, or provide a URL/Object to override the auto-generated form with a valid [eox-jsonform config](https://eox-a.github.io/EOxElements/?path=/story/elements-eox-layercontrol--layer-config). Defaults to `true` (auto-generation).|
 |Attribution|string| Optional attribution string for defined data |
 
 # VEDA
@@ -160,6 +161,7 @@ Special case to visualize geoDB data as features on the map. eodash requires dat
 |Assets|[string]| Required for type `tiles` List of assets to be used for tiles|
 |ColorFormula|string| Required for type `tiles` colorformula to be applied for rendering of tiles|
 |Nodata|number| Optional nodata override on source data |
+|Rasterform|string, object, boolean| Interactive form configuration for visualization parameters (sliders, dropdowns). Set to `false` to disable completely, or provide a URL/Object to override the auto-generated form with a valid [eox-jsonform config](https://eox-a.github.io/EOxElements/?path=/story/elements-eox-layercontrol--layer-config). Defaults to `true` (auto-generation).|
 |Attribution|string| Optional attribution string for defined data |
 
 # XCube Server
@@ -176,6 +178,7 @@ Example xcube datacube server endpoint https://api.earthsystemdatalab.net/api/og
 |Variable|string| Variable to extract from the datacube | KNDVI | 
 |ColormapName|string| Default colormap to use for tiles visualisation. See /colormaps.html endpoint of XCube server for available | rain | 
 |Rescale|[float,float]| Minimum and maximum values for rescaling the data | [0,5] | 
+|Rasterform|string, object, boolean| Interactive form configuration for visualization parameters (sliders, dropdowns). Set to `false` to disable completely, or provide a URL/Object to override the auto-generated form with a valid [eox-jsonform config](https://eox-a.github.io/EOxElements/?path=/story/elements-eox-layercontrol--layer-config). Defaults to `true` (auto-generation).|
 |Attribution|string| Optional attribution string for defined data |
 
 # Copernicus Marine Data Store WMTS
@@ -189,6 +192,7 @@ Example xcube datacube server endpoint https://api.earthsystemdatalab.net/api/og
 |Variable|string| Variable to extract from the datacube | KNDVI | 
 |Dimensions|mapping| Mapping of key:value parameters to add to the WMTS request. Their services is adding new features often. [For latest guide, see here](https://help.marine.copernicus.eu/en/articles/6478168-how-to-use-wmts-to-visualize-data) | style: 'cmap:rainbow,range:0.03/50,noClamp,logScale' | 
 |Query|mapping| Optional mapping with two allowed keys: Start and End accepting a datetime string for limitting the start and end time of collection. |Start: "2018-01-01T00:00:00Z" End: "2022-12-31T00:00:00Z" | 
+|Rasterform|string, object, boolean| Interactive form configuration for visualization parameters (sliders, dropdowns). Set to `false` to disable completely, or provide a URL/Object to override the auto-generated form with a valid [eox-jsonform config](https://eox-a.github.io/EOxElements/?path=/story/elements-eox-layercontrol--layer-config). Defaults to `true` (auto-generation).|
 |Attribution|string| Optional attribution string for defined data |
 
 # rasdaman WCS

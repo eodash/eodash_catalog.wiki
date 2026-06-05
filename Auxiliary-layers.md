@@ -19,6 +19,7 @@ Two yaml files can be created to list either base layers or overlays to be inclu
 |applyOptions|object| Optional applyOptions to pass to the ol-mapbox-style [apply function](https://openlayers.org/ol-mapbox-style/functions/apply.html) |
 | Colorlegend | [[Colorlegend](Colorlegend)] | `Colorlegend` object that describes how the colorlegend should be displayed |
 |DataProjection|[Projection](Projection)| Projection in which the resource is provided|
+|Rasterform|string, object, boolean| Interactive form configuration for visualization parameters (sliders, dropdowns). Set to `false` to disable completely, or provide a URL/Object to override the auto-generated form. Defaults to `true` (auto-generation).|
 
 
 ### Catalog integration
