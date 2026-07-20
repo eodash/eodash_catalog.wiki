@@ -89,7 +89,7 @@ This endpoint is intended to allow manually defining locations and times for pub
 |CollectionId|string| Identifier of the underlying [public dataset in SH](https://collections.sentinel-hub.com/) |
 |LayerId|string| Identifier for configured visualization (WMS) layer in SH |
 |Attribution|string| Optional attribution string for defined data |
-
+|TileSize|number| Optional tilesize value to be used in requests (defaults to `512`)| 
 
 # GeoDB 
 
