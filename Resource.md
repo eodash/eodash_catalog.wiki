@@ -145,7 +145,6 @@ Special case to visualize geoDB data as features on the map. eodash requires dat
 |Styles|[string]| List of styles to be added to the request when visualizing the data|
 |Version|string| Optional version string (defaults to `1.3.0`), options are `1.1.0`.|
 |TileSize|number| Optional tilesize value to be used in requests (defaults to `512`)| 
-|AvailableStyles|[string]| Optional list of WMS style identifiers. If omitted, the styles will be automatically fetched from the server's `GetCapabilities`.|
 |Rasterform|string, object, boolean| Interactive form configuration for visualization parameters (sliders, dropdowns). Set to `false` to disable completely, or provide a URL/Object to override the auto-generated form with a valid [eox-jsonform config](https://eox-a.github.io/EOxElements/?path=/story/elements-eox-layercontrol--layer-config). Defaults to `true` (auto-generation).|
 |Attribution|string| Optional attribution string for defined data |
 
