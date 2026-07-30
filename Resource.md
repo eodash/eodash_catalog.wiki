@@ -192,7 +192,6 @@ Example xcube datacube server endpoint https://api.earthsystemdatalab.net/api/og
 |Variable|string| Variable to extract from the datacube | KNDVI | 
 |Dimensions|mapping| Mapping of key:value parameters to add to the WMTS request. Their services is adding new features often. [For latest guide, see here](https://help.marine.copernicus.eu/en/articles/6478168-how-to-use-wmts-to-visualize-data) | style: 'cmap:rainbow,range:0.03/50,noClamp,logScale' | 
 |Query|mapping| Optional mapping with two allowed keys: Start and End accepting a datetime string for limitting the start and end time of collection. |Start: "2018-01-01T00:00:00Z" End: "2022-12-31T00:00:00Z" | 
-|AvailableStyles|[string]| Optional list of WMTS style identifiers. If omitted, the styles will be automatically fetched from the server's `GetCapabilities`.|
 |Rasterform|string, object, boolean| Interactive form configuration for visualization parameters (sliders, dropdowns). Set to `false` to disable completely, or provide a URL/Object to override the auto-generated form with a valid [eox-jsonform config](https://eox-a.github.io/EOxElements/?path=/story/elements-eox-layercontrol--layer-config). Defaults to `true` (auto-generation).|
 |Attribution|string| Optional attribution string for defined data |
 
