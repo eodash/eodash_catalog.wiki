@@ -77,6 +77,7 @@ In order to integrate a SH dataset a client id and secret needs to be configured
 |CollectionId|string| Identifier of the underlying dataset in SH (looks like a hash)|
 |LayerId|string| Identifier for configured visualization (WMS) layer in SH |
 |Attribution|string| Optional attribution string for defined data |
+|RemoveWebMapLinks|boolean|If false, prevents removal of existing web-map-links from the source STAC items before adding new ones. Defaults to true.|
 
 # Sentinel Hub WMS
 This endpoint is intended to allow manually defining locations and times for public sentinelhub collections. This is a very specific use case that will probably not be needed by an external integrator.
@@ -90,7 +91,7 @@ This endpoint is intended to allow manually defining locations and times for pub
 |LayerId|string| Identifier for configured visualization (WMS) layer in SH |
 |Attribution|string| Optional attribution string for defined data |
 |TileSize|number| Optional tilesize value to be used in requests (defaults to `512`)| 
-
+|RemoveWebMapLinks|boolean|If false, prevents removal of existing web-map-links from the source STAC items before adding new ones. Defaults to true.|
 # GeoDB 
 
 |Element|Type|Description|
@@ -163,7 +164,7 @@ Special case to visualize geoDB data as features on the map. eodash requires dat
 |Nodata|number| Optional nodata override on source data |
 |Rasterform|string, object, boolean| Interactive form configuration for visualization parameters (sliders, dropdowns). Set to `false` to disable completely, or provide a URL/Object to override the auto-generated form with a valid [eox-jsonform config](https://eox-a.github.io/EOxElements/?path=/story/elements-eox-layercontrol--layer-config). Defaults to `true` (auto-generation).|
 |Attribution|string| Optional attribution string for defined data |
-
+|RemoveWebMapLinks|boolean|If false, prevents removal of existing web-map-links from the source STAC items before adding new ones. Defaults to true.|
 # XCube Server
 
 Example xcube datacube server endpoint https://api.earthsystemdatalab.net/api/ogc/collections/datacubes
