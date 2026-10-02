@@ -20,6 +20,7 @@ Outputs of a process can be for example a set of geometries which needs a stylin
 |**Url**|string|**required** Url to the EndPoint API|
 |**Type**|string|**required** media type expected for result, e.g. `image/tiff`, `application/json`|
 |**Method**|string| optional: defaults to GET, method used for query|
+|**Title**|string| optional: Processing results layer name override| Defaults to "Results <endpoint-identifier> if not provided"
 |**EndPoint**|string| optional: string used to identify the endpoint, e.g. `eoxhub_workspaces`|
 |**Body**|string| optional: if POST method used, Url to template to be used for request body|
 |**Flatstyle**|string/[Flatstyle]| optional: Either a string with url to flatstyle definition that defines rendering of file on map (e.g. raster or vector results) or an array of Flatstyle objects with mapping of Identifier to Url of style|
