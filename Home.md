@@ -7,6 +7,28 @@ If you are here to learn how to provide information for data integrations we inv
 
 Formalized JSON schema is present in [eodash schemas repository](https://github.com/eodash/eodash-schemas)
 
+## Deployed MCP Server (https://eodash.mcp.eox.at)
+
+The EODash MCP server is deployed at `https://eodash.mcp.eox.at`.
+
+It provides tools for developers and AI coding assistants working with EODash catalog data:
+- **`validate_catalog_config`**: Validate collection and indicator YAML/JSON configurations directly against official schemas and domain rules before publishing.
+- **`find_examples`**: Search working catalog definitions, indicator configurations, and layer styles.
+
+### MCP Client Configuration
+
+Connect your MCP client via HTTP:
+
+```json
+{
+  "mcpServers": {
+    "eodash": {
+      "url": "https://eodash.mcp.eox.at"
+    }
+  }
+}
+```
+
 For more in depth understanding of the configuration options for the catalog generation here is the API description.
 
 # Catalog
