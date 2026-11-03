@@ -15,6 +15,7 @@ Following resource types are supported:
 * [XCube Server](#xcube-server)
 * [Copernicus Marine Data Store WMTS](#copernicus-marine-data-store-wmts)
 * [rasdaman WCS](#rasdaman-wcs)
+* [tiPg](#tipg)
 
 
 All resources share following properties:
